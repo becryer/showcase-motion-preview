@@ -1,0 +1,5 @@
+The Lake House listing film, 58 Key Bay Ln, Chelan, WA.
+First 12 seconds of Ben Cryer's film hosted at videos.aryeo.com for the live listing page
+https://listings.skippingstone.studio/videos/01996035-2912-72c4-8fd6-b1b3559ef19a
+96 WebP frames at 8 fps, folders 640 and 1280, named f001.webp through f096.webp.
+Replace both folders with a new sequence of the same names to drop in another clip.
