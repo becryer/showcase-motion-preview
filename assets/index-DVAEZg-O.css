@@ -206,7 +206,7 @@ main { padding-top: var(--nav-h); }
 
 .chapter-dark .intro { color: var(--color-paper-soft); }
 
-.lede, .svc-card p, .process-list p, .closing-copy p, .inquiry p {
+.lede, .svc-card p, .closing-copy p, .inquiry p {
   font-size: 16px;
   line-height: 1.55;
 }
@@ -561,29 +561,6 @@ main { padding-top: var(--nav-h); }
 
 .svc-note { color: var(--color-paper-soft); }
 
-.process h2 { margin-bottom: var(--space-xl); }
-
-.process-list {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-lg);
-  list-style: none;
-  padding: var(--space-lg) 0 0;
-  border-top: 1px solid var(--line-strong);
-}
-
-.process-n {
-  display: block;
-  margin-bottom: var(--space-xs);
-  font-family: var(--font-display);
-  font-size: 32px;
-  font-weight: 300;
-  font-variant-numeric: lining-nums;
-  letter-spacing: -0.03em;
-}
-
-.process-list h3 { margin-bottom: var(--space-2xs); font-size: 22px; }
-
 .form-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -811,8 +788,6 @@ main { padding-top: var(--nav-h); }
     width: 1px;
     transform-origin: top center;
   }
-
-  .process-list { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-md); }
 
   .form-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
 
